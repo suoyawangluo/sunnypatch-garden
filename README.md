@@ -1,8 +1,8 @@
 # 🌻 Sunnypatch Garden
 
-[![Sunnypatch Garden — best gardening game](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Rank](https://make.fun/badge/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Reward $100](https://make.fun/badge/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/suoyawangluo/sunnypatch-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/suoyawangluo/sunnypatch-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete, original gardening game for the [best gardening game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200) on [make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200). Plant seeds, keep the soil wet, harvest before the season turns — and earn the Golden Trowel.
 
